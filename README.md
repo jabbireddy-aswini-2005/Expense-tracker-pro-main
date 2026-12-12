@@ -51,7 +51,7 @@ ExpenseTrackerPro/
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/Kommuru-Jayavardhan-Reddy/Expense-tracker-pro.git
+git clone https://github.com/jabbireddy-aswini-2005/Expense-tracker-pro.git
 ```
 
 ### 2️⃣ Navigate to the Project Folder
