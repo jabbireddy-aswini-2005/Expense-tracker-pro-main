@@ -123,7 +123,7 @@ python expense_tracker.py
 
 ## 👨‍💻 Author
 
-**Jayavardhan Reddy Kommuru**
+**JabbiReddy Aswini**
 
 🎓 B.Tech – Computer Science (AI & Data Science)
 
