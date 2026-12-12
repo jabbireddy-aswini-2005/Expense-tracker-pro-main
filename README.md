@@ -127,9 +127,9 @@ python expense_tracker.py
 
 🎓 B.Tech – Computer Science (AI & Data Science)
 
-📧 **Email:** <jayavardhanreddy6021@gmail.com>
+📧 **Email:** <aswinireddy76702@gmail.com>
 
-🌐 **GitHub:** https://github.com/Kommuru-Jayavardhan-Reddy
+🌐 **GitHub:** https://github.com/jabbireddy-aswini-2005
 
 ---
 
